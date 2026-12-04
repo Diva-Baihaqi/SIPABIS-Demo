@@ -3,7 +3,7 @@
 # ==============================================================================
 # Stage 1: Base PHP 8.4 + Apache Runtime
 # ==============================================================================
-FROM php:8.4-apache AS php-base
+FROM php:8.6-apache AS php-base
 
 ENV APACHE_DOCUMENT_ROOT=/var/www/html/public
 
